@@ -1,0 +1,13 @@
+Academic Planner (Project)/
+│
+├── analytics.py/
+│
+├── gui.py/
+│
+├── main.py/
+│
+├── optimizer.py/
+│
+├── recommender.py/
+│
+└── README.md
